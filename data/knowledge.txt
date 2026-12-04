@@ -1,0 +1,11 @@
+[python]
+Python is a programming language known for readable syntax. It is commonly used for web development, data analysis, automation, and machine learning.
+
+[machine learning]
+Machine learning is a field of artificial intelligence. A model learns patterns from examples and uses those patterns to make predictions or decisions.
+
+[rag]
+Retrieval-augmented generation (RAG) finds relevant information in a collection of documents and gives that information to a language model as context for its answer. RAG can help answers use evidence from specific sources.
+
+[transformers]
+The Transformer is a neural network architecture that uses attention to process relationships between tokens. Transformers are widely used in modern language models.

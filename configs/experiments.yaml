@@ -1,0 +1,18 @@
+experiments:
+  direct:
+    retrieval: false
+    verification: false
+  traditional_rag:
+    retrieval: fixed
+    top_k: 5
+    verification: false
+  adaptive_rag:
+    retrieval: adaptive
+    verification: false
+  adaptive_verified:
+    retrieval: adaptive
+    verification: lexical_baseline
+    optional_verification: transformers_nli
+    max_retrieval_attempts: 2
+random_seed: 42
+max_examples: 100

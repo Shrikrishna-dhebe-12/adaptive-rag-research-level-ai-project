@@ -1,0 +1,10 @@
+max_retrieval_attempts: 2
+simple_query_max_words: 5
+moderate_top_k: 3
+complex_top_k: 5
+max_top_k: 10
+min_retrieval_score: 0.005
+min_evidence_confidence: 0.60
+allow_direct_answers: true
+abstain_when_unsupported: true
+
