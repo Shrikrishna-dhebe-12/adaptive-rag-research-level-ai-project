@@ -121,3 +121,7 @@ The unit tests cover core code behavior only. They do not validate LLM answer qu
 - Live search currently supplies short snippets rather than complete, independently validated pages.
 - Dataset formats and annotation meanings differ; keep transformations and dataset-specific results traceable.
 - This prototype is for research and learning, not high-stakes use.
+
+
+## dig structure
+<img width="3072" height="4080" alt="IMG20261204211412" src="https://github.com/user-attachments/assets/1a1a0954-d485-427f-ad36-11519cf6b19b" />
